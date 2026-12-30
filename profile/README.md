@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.zaltrack.dev"><img src="https://raw.githubusercontent.com/zaltrackdev/.github/main/profile/banner.png" alt="ZalTrack – Zalando Price Tracker API prices, history and alerts" width="100%"></a>
+  <a href="https://www.zaltrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=org-profile"><img src="https://raw.githubusercontent.com/zaltrackdev/.github/main/profile/banner.png" alt="ZalTrack – Zalando Price Tracker API prices, history and alerts" width="100%"></a>
 </p>
 
 <p align="center">
 
-[![Website](https://img.shields.io/badge/Website-zaltrack.dev-111827)](https://www.zaltrack.dev) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.zaltrack.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.zaltrack.dev/docs)
+[![Website](https://img.shields.io/badge/Website-zaltrack.dev-111827)](https://www.zaltrack.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![Get API key](https://img.shields.io/badge/Get%20an%20API%20key-111827)](https://www.zaltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.zaltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
 
 </p>
 
@@ -51,8 +51,8 @@ Use ZalTrack from your own language with a typed client:
 
 ### Tools
 
-[MCP server](https://www.zaltrack.dev/api/mcp) · [Claude plugin](https://github.com/zaltrackdev/zaltrack-plugin) · [API docs](https://www.zaltrack.dev/docs) · [OpenAPI](https://www.zaltrack.dev/openapi.json)
+[MCP server](https://www.zaltrack.dev/api/mcp) · [Claude plugin](https://github.com/zaltrackdev/zaltrack-plugin) · [API docs](https://www.zaltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · [OpenAPI](https://www.zaltrack.dev/openapi.json)
 
 ---
 
-📚 [API reference](https://www.zaltrack.dev/docs) · 🔑 [Get your API key](https://www.zaltrack.dev/signup) · 🌐 [www.zaltrack.dev](https://www.zaltrack.dev)
+📚 [API reference](https://www.zaltrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🔑 [Get your API key](https://www.zaltrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=org-profile) · 🌐 [www.zaltrack.dev](https://www.zaltrack.dev?utm_source=github&utm_medium=referral&utm_campaign=org-profile)
